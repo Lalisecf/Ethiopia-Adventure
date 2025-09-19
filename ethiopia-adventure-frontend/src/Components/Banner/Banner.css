@@ -1,0 +1,185 @@
+/* Container */
+.lg\:container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .slider-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  
+  /* Slide item */
+  .banner_slide_item {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    min-height: 500px;
+  }
+  
+  @media (min-width: 1024px) {
+    .banner_slide_item {
+      flex-direction: row;
+      padding: 4rem 0;
+      gap: 2rem;
+    }
+  }
+  
+  /* Banner text */
+  .banner_text {
+    flex: 1;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  @media (min-width: 1024px) {
+    .banner_text {
+      text-align: left;
+      padding-right: 2rem;
+    }
+  }
+  
+  /* Subtitle */
+  .banner-subtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #ffce6d;
+  }
+  
+  @media (min-width: 1024px) {
+    .banner-subtitle {
+      justify-content: flex-start;
+    }
+  }
+  
+  /* Title */
+  .banner-title {
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: #272343;
+  }
+  
+  @media (min-width: 768px) {
+    .banner-title {
+      font-size: 2.5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .banner-title {
+      font-size: 3rem;
+    }
+  }
+  
+  /* Button */
+  .banner-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #029fae;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+  
+  .banner-btn:hover {
+    background-color: #027f88;
+    transform: scale(1.05);
+  }
+  
+  .banner_image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+  }
+  
+  /* Clean oval styling for the image only */
+  .banner_image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.5s ease;
+  }
+  
+  @media (min-width: 768px) {
+    .banner_image img {
+      width: 1000px;
+      height: 450px; /* taller */
+      border-radius: 50% / 45%; /* adjust ratio for a smooth oval */
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .banner_image img {
+      width: 1000px;
+      height: 600px; /* taller */
+      border-radius: 50% / 45%; /* keeps it oval, not rectangle */
+    }
+  }
+  
+  
+  /* Optional hover effect */
+  .banner_image img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Slide indicator */
+  .banner-indicator {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    z-index: 10;
+    background-color: rgba(0,0,0,0.4);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+  }
+  
+  /* Slick dots */
+  .banner-dots {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex !important;
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 9999px;
+    padding: 0.5rem 1rem;
+    gap: 0.5rem;
+  }
+  
+  .banner-dots li {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 50%;
+    transition: all 0.3s;
+  }
+  
+  .banner-dots li.slick-active div {
+    background-color: #fff !important;
+  }
+  
+  .banner-dots li div {
+    background-color: rgba(255,255,255,0.4);
+  }
